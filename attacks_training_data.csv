@@ -1,0 +1,1001 @@
+attack_name,damage,energy
+weak bolt,0.11,0.09
+lunar wave,0.62,0.57
+shadow surge,0.60,0.55
+feral slash,0.60,0.55
+pierce,0.48,0.43
+void crash,0.82,0.78
+cosmic wave,0.70,0.65
+divine barrage,0.78,0.73
+weak leaf flutter,0.09,0.07
+blazing blast,0.75,0.70
+raging fire punch,0.72,0.67
+divine bolt,0.72,0.67
+hurricane,0.72,0.67
+crushing strike,0.62,0.57
+shadow sneak,0.28,0.24
+psychic crash,0.55,0.50
+fierce dragon surge,0.78,0.73
+fly,0.45,0.40
+glacial lance,0.82,0.78
+earthquake,0.70,0.65
+alpha storm,0.93,0.89
+outrage,0.78,0.73
+crackling storm,0.68,0.63
+peck,0.16,0.13
+crackling wave,0.58,0.53
+celestial storm,0.88,0.84
+titanic leaf storm,0.88,0.84
+divine surge,0.70,0.65
+tiny ice shard,0.06,0.05
+titanic dark surge,0.90,0.86
+glacial storm,0.82,0.78
+focus barrage,0.72,0.67
+focus punch,0.82,0.78
+minor lance,0.12,0.10
+shatter,0.62,0.57
+cosmic fury,0.80,0.75
+super barrage,0.68,0.63
+freezing kick,0.55,0.50
+frozen kick,0.52,0.47
+alpha wave,0.86,0.82
+ancient dragon blast,0.82,0.78
+zen headbutt,0.55,0.50
+mega fire blast,0.82,0.78
+sacred storm,0.78,0.73
+grass knot,0.40,0.35
+flame charge,0.38,0.34
+dark crash,0.55,0.50
+gentle punch,0.06,0.05
+turbo dragon surge,0.78,0.73
+crush,0.55,0.50
+cosmic crash,0.75,0.70
+ultimate barrage,0.93,0.89
+freezing strike,0.62,0.57
+eternal ice surge,0.89,0.85
+submission,0.55,0.50
+ground storm,0.65,0.60
+ancient water surge,0.75,0.70
+charge crash,0.60,0.55
+fairy crash,0.50,0.45
+final lance,0.90,0.86
+cosmic dark storm,0.84,0.80
+crushing kick,0.55,0.50
+quick attack,0.22,0.19
+wild wave,0.55,0.50
+poison crash,0.45,0.40
+ancient storm,0.80,0.75
+omega crash,0.90,0.86
+dissolve,0.45,0.40
+scorching punch,0.65,0.60
+giant wave,0.75,0.70
+vanquish,0.78,0.73
+massive bolt,0.82,0.77
+titanic wave,0.86,0.81
+giant strike,0.78,0.73
+water crash,0.55,0.50
+shattering lance,0.72,0.67
+alpha dark storm,0.90,0.86
+minor surge,0.11,0.09
+void wave,0.80,0.75
+super thunder surge,0.78,0.73
+bullet punch,0.30,0.26
+plasma wave,0.62,0.57
+fierce fire blast,0.72,0.67
+quick lance,0.30,0.26
+charge barrage,0.65,0.60
+giga drain,0.48,0.44
+alpha water surge,0.88,0.84
+fire fury,0.72,0.67
+tiny water drop,0.07,0.06
+rage,0.35,0.32
+rapid blast,0.45,0.40
+poison barrage,0.52,0.47
+rapid kick,0.32,0.27
+hyper rock storm,0.80,0.75
+water surge,0.60,0.55
+fury,0.65,0.60
+swift punch,0.32,0.28
+final surge,0.88,0.84
+void crush,0.85,0.80
+infinite surge,0.90,0.86
+critical surge,0.72,0.67
+feeble strike,0.07,0.05
+cursed strike,0.68,0.63
+primal water surge,0.83,0.78
+final crash,0.88,0.84
+infinite strike,0.90,0.86
+crash,0.55,0.50
+water wave,0.55,0.50
+fierce barrage,0.68,0.63
+power wave,0.62,0.57
+massive surge,0.85,0.80
+frozen surge,0.58,0.53
+focus blast,0.70,0.65
+water kick,0.45,0.40
+sacred surge,0.65,0.60
+wild bolt,0.58,0.53
+earthquake,0.70,0.65
+soft wave,0.08,0.06
+sear,0.40,0.36
+fierce strike,0.62,0.57
+discharge,0.60,0.55
+torrent,0.62,0.57
+dragon storm,0.82,0.78
+air slash,0.45,0.40
+sacred crush,0.65,0.60
+solar fury,0.75,0.70
+final storm,0.93,0.89
+mayhem,0.75,0.70
+blizzard,0.72,0.67
+ancient thunder,0.72,0.67
+fierce slash,0.60,0.55
+cursed blast,0.72,0.67
+burning lance,0.68,0.63
+alpha ice surge,0.88,0.84
+tiny rock chip,0.06,0.05
+feral kick,0.55,0.50
+omega barrage,0.93,0.89
+force surge,0.62,0.57
+inferno,0.75,0.70
+hyper barrage,0.78,0.73
+fire bolt,0.55,0.50
+feral blast,0.68,0.63
+fusion bolt,0.75,0.70
+giant barrage,0.82,0.78
+plasma blast,0.68,0.63
+electro ball,0.52,0.47
+wild barrage,0.65,0.60
+raging thunder,0.74,0.69
+volcanic surge,0.75,0.70
+ancient ice surge,0.76,0.71
+crackling strike,0.58,0.53
+crackling bolt,0.62,0.57
+titanic slash,0.86,0.81
+quick strike,0.28,0.24
+swift lance,0.42,0.37
+ancient barrage,0.70,0.65
+turbo fire blast,0.72,0.67
+feral surge,0.65,0.60
+ultimate ice surge,0.91,0.87
+glacial lance,0.78,0.73
+fire wave,0.58,0.53
+scratch,0.15,0.12
+leaf punch,0.38,0.33
+ground slam,0.55,0.50
+leaf bolt,0.45,0.40
+feeble punch,0.05,0.04
+final bolt,0.88,0.84
+rapid bolt,0.40,0.36
+glacial fury,0.80,0.75
+raging surge,0.72,0.67
+maul,0.62,0.57
+crushing crash,0.65,0.60
+shockwave,0.55,0.50
+thunder barrage,0.72,0.67
+steel wave,0.50,0.45
+fire kick,0.50,0.45
+mega blast,0.80,0.75
+giant lance,0.80,0.75
+gentle wave,0.06,0.05
+soft slash,0.09,0.07
+charge blast,0.62,0.57
+fierce wave,0.60,0.55
+giga impact,0.85,0.80
+cosmic punch,0.72,0.67
+poison wave,0.42,0.37
+shattering blast,0.72,0.67
+supreme thunder blast,0.92,0.88
+colossal bolt,0.85,0.80
+fire punch,0.52,0.47
+scorching surge,0.68,0.63
+massive barrage,0.88,0.84
+havoc,0.78,0.73
+void storm,0.88,0.84
+crackling lance,0.65,0.60
+critical thunder surge,0.80,0.75
+ground blast,0.60,0.55
+freezing surge,0.60,0.55
+salvo,0.52,0.47
+crackling blast,0.62,0.57
+flamethrower,0.62,0.56
+giant bolt,0.78,0.73
+seed flare,0.80,0.75
+scorching strike,0.68,0.63
+night slash,0.45,0.40
+blast,0.45,0.40
+super leaf surge,0.68,0.63
+mega barrage,0.75,0.70
+fairy lance,0.55,0.50
+surge,0.50,0.45
+shadow bolt,0.52,0.47
+ambush,0.55,0.50
+eternal lance,0.88,0.84
+turbo fire,0.65,0.59
+critical fire blast,0.78,0.73
+storm,0.65,0.60
+divine wave,0.68,0.63
+fire lance,0.65,0.60
+fairy punch,0.40,0.35
+final strike,0.88,0.84
+supreme barrage,0.90,0.86
+freezing wave,0.55,0.50
+brutal bolt,0.65,0.60
+thunder lance,0.70,0.65
+power surge,0.65,0.60
+tiny thunder bolt,0.07,0.05
+water spout,0.80,0.75
+powder snow,0.18,0.15
+critical ice,0.70,0.65
+scorching blast,0.72,0.67
+hyper water surge,0.83,0.78
+super lance,0.70,0.65
+giant surge,0.80,0.75
+fire blast,0.72,0.67
+ancient water,0.65,0.60
+giant rock blast,0.78,0.73
+titanic surge,0.90,0.86
+colossal thunder surge,0.90,0.86
+cross chop,0.62,0.57
+weak steel scratch,0.11,0.09
+turbo thunder surge,0.75,0.70
+burning strike,0.65,0.60
+cursed bolt,0.68,0.63
+force crash,0.62,0.57
+psycho cut,0.50,0.45
+psychic lance,0.58,0.53
+focused fire blast,0.68,0.63
+omega surge,0.90,0.86
+colossal slash,0.84,0.79
+ghost crash,0.50,0.45
+smash,0.50,0.46
+shadow ball,0.50,0.45
+feral wave,0.58,0.53
+cosmic surge,0.75,0.70
+crushing barrage,0.68,0.63
+tiny blast,0.10,0.08
+impale,0.58,0.53
+void strike,0.80,0.75
+rapid surge,0.42,0.38
+freezing punch,0.58,0.53
+leaf blade,0.45,0.40
+mega surge,0.75,0.70
+legendary blast,0.95,0.91
+infinite crash,0.90,0.86
+slash,0.38,0.34
+swift wave,0.35,0.31
+massive ice storm,0.86,0.82
+shattering wave,0.68,0.63
+puncture,0.50,0.45
+omega storm,0.95,0.91
+ground surge,0.58,0.53
+enormous kick,0.75,0.70
+giant leaf storm,0.80,0.75
+shadow crash,0.55,0.50
+wicked blow,0.72,0.68
+super fire blast,0.75,0.70
+dark bolt,0.52,0.47
+raging wave,0.68,0.63
+ice blast,0.62,0.57
+lance,0.60,0.55
+plasma surge,0.65,0.60
+ghost barrage,0.58,0.53
+flame burst,0.42,0.38
+rend,0.58,0.53
+earth surge,0.58,0.53
+omega ice surge,0.90,0.86
+dragon barrage,0.72,0.67
+legendary crash,0.93,0.89
+hyper dragon blast,0.88,0.84
+cyclone,0.65,0.60
+turbo ice storm,0.70,0.65
+tiny wave,0.06,0.05
+infinite thunder blast,0.97,0.93
+critical thunder,0.74,0.69
+freezing lance,0.63,0.58
+alpha surge,0.88,0.84
+shadow blast,0.65,0.60
+cosmic storm,0.85,0.80
+dragon pulse,0.65,0.58
+dark wave,0.55,0.50
+solar blast,0.75,0.70
+swift barrage,0.44,0.39
+lava blast,0.70,0.65
+primal steel blast,0.82,0.78
+primal dragon blast,0.90,0.86
+fairy fury,0.65,0.60
+colossal punch,0.82,0.77
+dark storm,0.72,0.67
+brutal blast,0.70,0.65
+swift kick,0.30,0.26
+frozen crash,0.58,0.53
+raging fury,0.78,0.73
+infinite lance,0.92,0.88
+primal thunder,0.80,0.75
+force strike,0.63,0.58
+draco meteor,0.88,0.84
+power strike,0.68,0.63
+lunar blast,0.72,0.67
+solar wave,0.65,0.60
+swift strike,0.38,0.34
+titanic barrage,0.92,0.88
+feral barrage,0.68,0.63
+brutal thunder surge,0.74,0.69
+cosmic fire storm,0.85,0.80
+eternal storm,0.92,0.88
+titanic blast,0.92,0.88
+dragon breath,0.52,0.47
+water punch,0.48,0.43
+divine storm,0.80,0.75
+weak blast,0.14,0.12
+critical wave,0.68,0.63
+mega rock storm,0.78,0.73
+void blast,0.85,0.80
+cosmic steel blast,0.82,0.78
+titanic thunder blast,0.92,0.88
+omega rock storm,0.88,0.84
+mega punch,0.72,0.67
+mind blown,0.88,0.84
+incinerate,0.52,0.47
+alpha blast,0.90,0.86
+shattering bolt,0.70,0.65
+eternal blast,0.88,0.84
+massive wave,0.80,0.75
+night daze,0.65,0.60
+mega water surge,0.80,0.75
+alpha fire storm,0.91,0.87
+supreme bolt,0.85,0.80
+wild punch,0.55,0.50
+freezing bolt,0.58,0.53
+alpha shadow storm,0.91,0.87
+cosmic lance,0.78,0.73
+frozen lance,0.60,0.55
+infinite dragon blast,0.98,0.94
+thunder blast,0.72,0.67
+super wave,0.60,0.55
+swift water surge,0.45,0.40
+dark barrage,0.62,0.57
+lunar fury,0.72,0.67
+enormous strike,0.80,0.75
+infernal surge,0.80,0.75
+alpha thunder blast,0.93,0.89
+focused shadow blast,0.68,0.63
+supreme ice surge,0.88,0.84
+rock storm,0.60,0.55
+eternal strike,0.85,0.80
+detonate,0.70,0.65
+ultimate storm,0.95,0.91
+extreme speed,0.48,0.43
+charge beam,0.42,0.38
+steel barrage,0.60,0.55
+colossal lance,0.88,0.84
+thunder fury,0.74,0.69
+feeble surge,0.07,0.05
+infernal barrage,0.88,0.84
+feeble slash,0.06,0.05
+ultimate lance,0.92,0.88
+turbo surge,0.65,0.60
+super ice storm,0.72,0.67
+shadow force,0.80,0.75
+hyper punch,0.70,0.65
+steel blast,0.58,0.53
+brutal strike,0.65,0.60
+volcanic lance,0.80,0.75
+colossal barrage,0.90,0.86
+cosmic water surge,0.82,0.78
+water barrage,0.62,0.57
+poison lance,0.50,0.45
+storm punch,0.55,0.50
+sacred thunder,0.68,0.63
+leaf kick,0.35,0.30
+volcanic fury,0.82,0.78
+judgment,0.80,0.75
+dark pulse,0.48,0.43
+rock punch,0.38,0.34
+celestial fury,0.85,0.80
+infinite ice surge,0.93,0.89
+ultimate crash,0.90,0.86
+earth storm,0.65,0.60
+shred,0.60,0.55
+ancient leaf blast,0.74,0.69
+rock lance,0.52,0.47
+strike,0.28,0.24
+quick barrage,0.34,0.29
+freezing blast,0.65,0.60
+massive water surge,0.86,0.82
+shattering crash,0.70,0.65
+ghost surge,0.55,0.50
+massive blast,0.88,0.84
+solar storm,0.78,0.73
+sacred fire,0.70,0.65
+rock crash,0.48,0.43
+weak surge,0.12,0.10
+ultimate surge,0.90,0.86
+wild surge,0.62,0.57
+thunder,0.72,0.67
+celestial lance,0.82,0.78
+aurora beam,0.48,0.43
+wave blast,0.62,0.57
+wild ice strike,0.60,0.55
+ancient rock storm,0.76,0.71
+omega leaf blast,0.86,0.82
+leaf fury,0.66,0.61
+ancient steel blast,0.76,0.71
+divine fury,0.78,0.73
+weak punch,0.10,0.08
+steel storm,0.65,0.60
+hydro pump,0.72,0.67
+feeble lance,0.08,0.06
+omega dark storm,0.92,0.88
+rock bolt,0.45,0.40
+rupture,0.68,0.63
+tiny surge,0.08,0.06
+blazing fire punch,0.75,0.70
+titanic steel blast,0.88,0.84
+colossal dragon blast,0.90,0.86
+rapid strike,0.42,0.38
+bubble,0.15,0.13
+burning kick,0.58,0.53
+enormous bolt,0.80,0.75
+water pulse,0.45,0.40
+scorching kick,0.62,0.57
+lunar barrage,0.68,0.63
+flare blitz,0.82,0.78
+shadow kick,0.38,0.33
+fairy bolt,0.48,0.43
+gust,0.18,0.15
+super rock storm,0.70,0.65
+jet punch,0.35,0.31
+brutal slash,0.63,0.58
+ultimate fire storm,0.93,0.89
+thunder crash,0.65,0.60
+gentle bolt,0.07,0.05
+raging ice strike,0.70,0.65
+fierce surge,0.65,0.60
+shadow claw,0.42,0.37
+supreme fire storm,0.90,0.86
+legendary lance,0.95,0.91
+primal leaf blast,0.80,0.75
+ghost blast,0.58,0.53
+beam,0.52,0.47
+massive steel surge,0.84,0.80
+cascade,0.58,0.53
+raging ice,0.70,0.65
+blazing punch,0.68,0.63
+tiny shadow flick,0.08,0.06
+colossal kick,0.80,0.75
+giant ice surge,0.80,0.75
+bolt strike,0.82,0.78
+critical dragon surge,0.82,0.78
+swift,0.38,0.34
+stomp,0.35,0.31
+celestial surge,0.78,0.73
+ice surge,0.58,0.53
+supreme crash,0.86,0.82
+mega crash,0.72,0.67
+turbo shadow blast,0.72,0.67
+cursed fury,0.75,0.70
+aura sphere,0.65,0.60
+swift thunder surge,0.50,0.45
+colossal dark blast,0.86,0.82
+mega steel surge,0.78,0.73
+brutal shadow blast,0.72,0.67
+wild strike,0.60,0.55
+rock fury,0.68,0.63
+rapid thunder surge,0.55,0.50
+dark blast,0.65,0.60
+rising wave,0.58,0.53
+wild water slam,0.58,0.53
+super steel surge,0.70,0.65
+massive lance,0.85,0.80
+drain,0.40,0.36
+titanic strike,0.88,0.84
+frozen barrage,0.62,0.57
+surf,0.58,0.53
+shock wave,0.48,0.43
+fierce shadow blast,0.72,0.67
+massive rock storm,0.84,0.80
+focus bolt,0.68,0.63
+void bolt,0.82,0.77
+thunder fang,0.42,0.38
+fierce kick,0.55,0.50
+focus lance,0.72,0.67
+cosmic rock storm,0.80,0.75
+scorch,0.42,0.37
+doom desire,0.72,0.67
+primal shadow storm,0.86,0.82
+rapid slash,0.38,0.33
+rising water,0.58,0.53
+obliterate,0.90,0.86
+cursed crash,0.70,0.65
+tiny poison drip,0.06,0.05
+primal fire,0.78,0.73
+final crush,0.90,0.86
+storm kick,0.52,0.47
+gouge,0.52,0.47
+super bolt,0.62,0.57
+dragon lance,0.70,0.65
+super dark blast,0.72,0.67
+wave crash,0.60,0.55
+weak slash,0.11,0.09
+tackle,0.18,0.15
+massive dragon blast,0.90,0.86
+minor bolt,0.10,0.08
+titanic rock blast,0.86,0.82
+force punch,0.60,0.55
+massive dark blast,0.86,0.82
+wild thunder kick,0.65,0.60
+supreme blast,0.88,0.84
+swift blast,0.42,0.37
+explosion,0.92,0.88
+cosmic bolt,0.72,0.67
+charge punch,0.55,0.50
+titanic dragon surge,0.92,0.88
+aqua tail,0.52,0.47
+weak kick,0.09,0.07
+absorb,0.12,0.10
+cross poison,0.52,0.47
+char,0.38,0.34
+crunch,0.48,0.43
+ghost wave,0.50,0.45
+dragon blast,0.72,0.67
+infernal wave,0.78,0.73
+rapid punch,0.35,0.30
+crushing bolt,0.62,0.57
+dragon claw,0.58,0.52
+corrode,0.42,0.37
+turbo blast,0.68,0.63
+brutal ice storm,0.70,0.65
+ruin,0.82,0.78
+water lance,0.60,0.55
+turbo ice,0.63,0.57
+quick kick,0.24,0.20
+weak shadow touch,0.09,0.07
+pummel,0.58,0.53
+cleave,0.55,0.50
+dragon fury,0.80,0.75
+tiny steel scratch,0.07,0.06
+wild shadow punch,0.63,0.58
+focus wave,0.65,0.60
+infernal lance,0.85,0.80
+supreme surge,0.86,0.82
+fierce thunder surge,0.74,0.69
+devastate,0.85,0.80
+void lance,0.85,0.80
+fracture,0.60,0.55
+alpha bolt,0.88,0.84
+primal rock storm,0.82,0.78
+focused ice storm,0.65,0.60
+swift fire blast,0.48,0.43
+supreme wave,0.83,0.78
+alpha dragon blast,0.94,0.90
+swift shadow blast,0.48,0.43
+massive fire blast,0.88,0.84
+force blast,0.68,0.63
+super dragon blast,0.78,0.73
+colossal strike,0.85,0.80
+gentle kick,0.05,0.04
+primal thunder blast,0.88,0.84
+turbo kick,0.60,0.54
+brave bird,0.72,0.68
+erode,0.35,0.31
+omega dragon blast,0.96,0.92
+rock surge,0.50,0.45
+legendary barrage,0.96,0.92
+alpha rock storm,0.86,0.82
+rush,0.42,0.38
+raging blast,0.75,0.70
+colossal wave,0.83,0.78
+ancient blast,0.72,0.67
+alpha lance,0.90,0.86
+minor blast,0.13,0.11
+hyper dark blast,0.82,0.78
+ice storm,0.70,0.65
+enormous lance,0.83,0.78
+brutal punch,0.62,0.57
+dark fury,0.72,0.67
+legendary fire storm,0.96,0.92
+volcanic crash,0.78,0.73
+feral lance,0.65,0.60
+primal lance,0.80,0.75
+glacial blast,0.78,0.73
+water storm,0.68,0.63
+magnitude,0.50,0.46
+future sight,0.65,0.60
+poison bolt,0.42,0.37
+crushing lance,0.65,0.60
+head smash,0.65,0.60
+omega steel blast,0.90,0.86
+overheat,0.80,0.76
+soft barrage,0.12,0.10
+rising storm,0.70,0.65
+shadow fury,0.70,0.65
+eternal crash,0.86,0.82
+burning crash,0.65,0.60
+massive leaf surge,0.82,0.78
+quick blast,0.32,0.27
+bullet seed,0.38,0.34
+tiny lance,0.09,0.07
+infernal crash,0.82,0.78
+cursed wave,0.65,0.60
+flurry,0.50,0.45
+astral barrage,0.88,0.84
+omega crush,0.92,0.88
+focused thunder surge,0.70,0.65
+final barrage,0.91,0.87
+mega storm,0.82,0.78
+bludgeon,0.60,0.55
+scorching fire blast,0.78,0.73
+vengeance,0.68,0.63
+leaf blast,0.55,0.50
+charge,0.38,0.34
+rapid fire blast,0.52,0.47
+rapid water surge,0.48,0.43
+crackling crash,0.62,0.57
+blazing wave,0.68,0.63
+burning surge,0.65,0.60
+alpha crash,0.88,0.84
+fusion flare,0.75,0.70
+solar barrage,0.72,0.67
+giant dragon surge,0.84,0.80
+fairy surge,0.55,0.50
+weak rock chip,0.11,0.09
+primal ice,0.76,0.71
+swift surge,0.38,0.34
+charge kick,0.52,0.47
+thunder storm,0.78,0.73
+brutal fire blast,0.72,0.67
+rising fire,0.60,0.55
+blazing ice strike,0.68,0.63
+colossal blast,0.90,0.86
+eternal shadow storm,0.91,0.87
+colossal shadow blast,0.88,0.84
+alpha steel blast,0.88,0.84
+mega thunder surge,0.84,0.80
+giant shadow storm,0.82,0.78
+wild charge,0.72,0.68
+barrage,0.55,0.50
+fire spin,0.35,0.31
+scorching lance,0.70,0.65
+avalanche,0.58,0.53
+critical kick,0.65,0.60
+weak poison drip,0.09,0.07
+rock kick,0.35,0.30
+giant punch,0.75,0.70
+solar surge,0.68,0.63
+dragon crash,0.65,0.60
+super water surge,0.72,0.67
+ghost bolt,0.48,0.43
+ancient shadow,0.72,0.67
+prismatic laser,0.82,0.78
+ember,0.20,0.18
+fierce ice storm,0.70,0.65
+alpha barrage,0.91,0.87
+wild lance,0.62,0.57
+burning punch,0.62,0.57
+feral bolt,0.62,0.57
+psychic,0.62,0.57
+shadow wave,0.55,0.50
+mega leaf surge,0.76,0.71
+primal fire storm,0.85,0.80
+tiny leaf flutter,0.07,0.05
+hyper beam,0.88,0.84
+infinite shadow storm,0.96,0.92
+raging thunder kick,0.74,0.69
+hyper lance,0.80,0.75
+void surge,0.82,0.78
+crackling punch,0.55,0.50
+divine crash,0.72,0.67
+burning wave,0.60,0.55
+fissure,0.92,0.88
+cursed lance,0.72,0.67
+celestial crash,0.80,0.75
+burst,0.50,0.45
+infinite fire storm,0.95,0.91
+dragon punch,0.55,0.50
+fairy barrage,0.58,0.53
+critical bolt,0.72,0.67
+vortex,0.62,0.57
+supreme shadow storm,0.90,0.86
+earth blast,0.60,0.55
+dig,0.48,0.43
+primal water,0.74,0.69
+raging dragon surge,0.80,0.75
+gentle slash,0.07,0.06
+titanic ice surge,0.88,0.84
+hyper wave,0.72,0.67
+cursed barrage,0.75,0.70
+omega thunder blast,0.95,0.91
+power blast,0.72,0.67
+hyper ice storm,0.83,0.78
+quick punch,0.22,0.18
+final wave,0.86,0.82
+ice crash,0.55,0.50
+omega bolt,0.90,0.86
+burning barrage,0.70,0.65
+soft bolt,0.09,0.07
+poison fury,0.62,0.57
+focus kick,0.70,0.65
+minor punch,0.10,0.08
+crushing wave,0.60,0.55
+lunar crush,0.68,0.63
+fire fang,0.42,0.38
+brutal dragon surge,0.78,0.73
+focused dragon surge,0.72,0.67
+super surge,0.68,0.63
+blazing lance,0.73,0.68
+psychic wave,0.55,0.50
+fierce blast,0.68,0.63
+ancient shadow storm,0.80,0.75
+fairy wave,0.50,0.45
+ancient power,0.48,0.43
+retaliate,0.55,0.50
+slam,0.42,0.37
+water blast,0.65,0.60
+ice shard,0.32,0.28
+lava storm,0.75,0.70
+scorching bolt,0.65,0.60
+cosmic dragon blast,0.90,0.86
+mud shot,0.32,0.28
+freeze dry,0.55,0.50
+glacial bolt,0.72,0.67
+rock barrage,0.55,0.50
+shadow punch,0.40,0.35
+void barrage,0.88,0.84
+volcanic blast,0.80,0.75
+rapid lance,0.44,0.39
+solar beam,0.72,0.67
+giant steel blast,0.80,0.75
+colossal ice storm,0.86,0.82
+titanic water blast,0.88,0.84
+legendary ice surge,0.94,0.90
+leaf barrage,0.52,0.47
+feral strike,0.62,0.57
+power bolt,0.68,0.63
+blazing strike,0.70,0.65
+psychic blast,0.62,0.57
+supreme lance,0.88,0.84
+wrath,0.70,0.65
+feeble blast,0.09,0.07
+petal blizzard,0.65,0.60
+cursed storm,0.78,0.73
+supreme crush,0.88,0.84
+infinite blast,0.92,0.88
+celestial barrage,0.85,0.80
+weak thunder shock,0.10,0.08
+zap cannon,0.70,0.66
+titanic shadow storm,0.90,0.86
+fierce lance,0.65,0.60
+rapid wave,0.38,0.34
+mega kick,0.70,0.65
+infinite barrage,0.94,0.90
+assault,0.65,0.60
+ice bolt,0.55,0.50
+mangle,0.65,0.60
+squall,0.45,0.40
+pound,0.16,0.13
+rapid barrage,0.48,0.43
+mega dark blast,0.80,0.75
+bolt,0.55,0.50
+hyper fire blast,0.85,0.80
+eruption,0.85,0.80
+thrash,0.65,0.60
+tempest,0.70,0.65
+blazing crash,0.70,0.65
+supreme strike,0.85,0.80
+titanic kick,0.82,0.78
+rock slide,0.48,0.43
+giant slash,0.76,0.71
+glacial surge,0.72,0.67
+massive kick,0.78,0.73
+crushing punch,0.58,0.53
+titanic punch,0.85,0.80
+legendary strike,0.93,0.89
+cursed surge,0.70,0.65
+hyper storm,0.85,0.80
+kick,0.18,0.15
+ultimate dragon blast,0.96,0.92
+spark,0.30,0.26
+ice lance,0.60,0.55
+burning blast,0.70,0.65
+rising fury,0.65,0.60
+ultimate crush,0.92,0.88
+earth slam,0.55,0.50
+soft blast,0.12,0.10
+ultimate thunder blast,0.95,0.91
+mega shadow blast,0.82,0.78
+bone rush,0.45,0.40
+punch,0.20,0.17
+lava wave,0.65,0.60
+super punch,0.65,0.60
+steel fury,0.70,0.65
+ignite,0.35,0.31
+infernal strike,0.82,0.78
+power punch,0.65,0.60
+legendary dragon blast,0.99,0.95
+raging crush,0.70,0.65
+volcanic barrage,0.82,0.78
+frozen bolt,0.55,0.50
+hyper shadow blast,0.85,0.80
+lava plume,0.55,0.51
+steel surge,0.55,0.50
+raging storm,0.80,0.75
+wrap,0.18,0.15
+sky attack,0.65,0.60
+leaf wave,0.48,0.43
+storm slash,0.55,0.50
+hyper kick,0.68,0.63
+quick slash,0.25,0.21
+super crash,0.65,0.60
+ancient ice,0.68,0.63
+gentle blast,0.10,0.08
+volley,0.48,0.43
+dragon wave,0.60,0.55
+steel punch,0.45,0.40
+turbo wave,0.60,0.54
+rock wrecker,0.75,0.70
+ultimate shadow storm,0.93,0.89
+blazing surge,0.72,0.67
+steel bolt,0.50,0.45
+soft lance,0.11,0.09
+colossal water surge,0.86,0.82
+tiny dark flick,0.06,0.05
+massive shadow wave,0.84,0.80
+feral punch,0.58,0.53
+rapid ice storm,0.50,0.45
+weak dark pulse,0.10,0.08
+combust,0.52,0.47
+omega water surge,0.90,0.86
+solar bolt,0.68,0.63
+onslaught,0.72,0.67
+primal ice surge,0.83,0.78
+tremor,0.48,0.43
+primal fury,0.82,0.78
+eternal fire storm,0.91,0.87
+quake,0.58,0.53
+ice fury,0.70,0.65
+feeble barrage,0.09,0.07
+steel crash,0.52,0.47
+hyper surge,0.78,0.73
+ice wave,0.52,0.47
+rising surge,0.60,0.55
+thunder bolt,0.62,0.57
+critical punch,0.68,0.63
+colossal surge,0.88,0.84
+heat wave,0.65,0.60
+colossal steel surge,0.84,0.80
+weak ice shard,0.11,0.09
+eternal bolt,0.85,0.80
+enormous barrage,0.85,0.80
+cosmic barrage,0.78,0.73
+giant fire storm,0.82,0.78
+freezing crash,0.60,0.55
+shattering punch,0.65,0.60
+soft kick,0.07,0.05
+lunar bolt,0.65,0.60
+pulse,0.48,0.43
+ghost punch,0.40,0.35
+hyper leaf surge,0.78,0.73
+gentle barrage,0.10,0.08
+sheer cold,0.92,0.88
+ghost lance,0.55,0.50
+infinite bolt,0.90,0.86
+leaf surge,0.52,0.47
+power crash,0.65,0.60
+force kick,0.57,0.52
+solar punch,0.65,0.60
+bone club,0.35,0.31
+mud bomb,0.38,0.34
+spacial rend,0.80,0.75
+alpha crush,0.90,0.86
+wave strike,0.55,0.50
+sacred lance,0.72,0.67
+fairy storm,0.65,0.60
+soft punch,0.08,0.06
+cut,0.28,0.24
+supreme dragon blast,0.93,0.89
+infernal bolt,0.80,0.75
+enormous punch,0.78,0.73
+swift ice storm,0.46,0.41
+charge lance,0.62,0.57
+batter,0.52,0.47
+dragon rush,0.70,0.65
+stone edge,0.58,0.53
+brutal surge,0.67,0.62
+massive punch,0.80,0.75
+supreme storm,0.92,0.88
+massive slash,0.82,0.77
+massive strike,0.82,0.78
+plasma storm,0.72,0.67
+cosmic thunder blast,0.88,0.84
+tiny slash,0.07,0.06
+leaf lance,0.50,0.45
+glacial strike,0.75,0.70
+blue flare,0.80,0.75
+lava surge,0.68,0.63
+fairy blast,0.58,0.53
+hyper blast,0.82,0.78
+cosmic shadow storm,0.85,0.80
+colossal leaf surge,0.82,0.78
+colossal fire blast,0.88,0.84
+infinite crush,0.92,0.88
+ultimate blast,0.92,0.88
+alpha leaf blast,0.84,0.80
+blazing kick,0.65,0.60
+crackling barrage,0.68,0.63
+massive thunder surge,0.90,0.86
+lunar storm,0.75,0.70
+power lance,0.70,0.65
+rapid shadow blast,0.52,0.47
+cosmic leaf blast,0.78,0.73
+ghost fury,0.68,0.63
+giant water blast,0.80,0.75
+wild fire punch,0.62,0.57
+tiny barrage,0.10,0.08
+shadow storm,0.72,0.67
+enormous blast,0.85,0.80
+swift slash,0.35,0.30
+alpha strike,0.88,0.84
+ice barrage,0.62,0.57
+ancient lance,0.75,0.70
+ancient dark storm,0.78,0.73
+mega ice storm,0.80,0.75
+carnage,0.80,0.75
+super kick,0.62,0.57
+weak lance,0.13,0.11
+earth power,0.62,0.57
+lacerate,0.55,0.50
+minor strike,0.12,0.10
+legendary crush,0.95,0.91
+bite,0.22,0.19
+foul play,0.58,0.53
+giant blast,0.82,0.78
+mega dragon blast,0.84,0.80
+mega wave,0.68,0.63
+weak water splash,0.10,0.08
+fire crash,0.60,0.55
+charge bolt,0.58,0.53
+chaos,0.72,0.67
+legendary thunder blast,0.98,0.94
+rising lance,0.65,0.60
+water bolt,0.52,0.47
+storm lance,0.65,0.60
+eternal surge,0.86,0.82
+power gem,0.52,0.47
+omega blast,0.92,0.88
+soft surge,0.10,0.08
+raging water,0.68,0.63
+volt tackle,0.78,0.73
+flare,0.48,0.43
+energy ball,0.55,0.50
+omega shadow storm,0.93,0.89
+power barrage,0.72,0.67
+minor slash,0.11,0.09
+tiny kick,0.05,0.04
+quick wave,0.26,0.22
+fire storm,0.72,0.67
+mega lance,0.78,0.73
+quick surge,0.30,0.25
+mach punch,0.28,0.25
+wave surge,0.58,0.53
+gentle strike,0.08,0.06
+deluge,0.68,0.63
+ice kick,0.45,0.40
+primal dark storm,0.85,0.80
+infernal fury,0.85,0.80
+charge strike,0.58,0.53
+thunder surge,0.68,0.63
+volcanic bolt,0.75,0.70
+colossal rock storm,0.84,0.80
+gentle lance,0.09,0.07
+titanic bolt,0.88,0.84
+raging shadow blast,0.72,0.67
+tiny fire spark,0.08,0.06
+ancient fire storm,0.78,0.73
+cosmic ice surge,0.82,0.78
+fire barrage,0.68,0.63
+eternal thunder blast,0.93,0.89
+sacred wave,0.62,0.57
+wave,0.35,0.31
+psychic storm,0.70,0.65
+rock wave,0.45,0.40
